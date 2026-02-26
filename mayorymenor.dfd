@@ -1,0 +1,71 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+5
+1
+8
+n1,n2,n3
+7
+0
+1
+13
+n1>n2 y n1>n3
+7
+0
+1
+13
+n2>n1 y n2>n3
+5
+1
+8
+mayor=n3
+13
+5
+1
+8
+mayor=n2
+13
+13
+5
+1
+8
+mayor=n1
+13
+4
+1
+27
+mayor," es tu número mayor"
+7
+0
+1
+13
+n1<n2 y n1<n3
+7
+0
+1
+13
+n2<n1 y n2<n3
+5
+1
+8
+menor=n3
+13
+5
+1
+8
+menor=n2
+13
+13
+5
+1
+8
+menor=n1
+13
+4
+1
+27
+menor," es tu número menor"
+1
